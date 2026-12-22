@@ -1,0 +1,91 @@
+{
+  "channels": [
+    "knee2d_L",
+    "knee2d_R",
+    "hip_drop",
+    "shin_drop",
+    "knee_cave",
+    "knee_cave_L",
+    "knee_cave_R",
+    "hip_shift",
+    "knee_asym",
+    "stance_w",
+    "ankle_y_diff",
+    "chest_drop",
+    "side_tilt",
+    "torso_lean_z"
+  ],
+  "abs_channels": [
+    "hip_drop",
+    "knee2d_L",
+    "knee2d_R",
+    "knee_cave",
+    "stance_w"
+  ],
+  "mistakes": [
+    "knee_caving",
+    "forward_lean",
+    "hips_shoot_up",
+    "hip_shift",
+    "heel_lift"
+  ],
+  "rules": [
+    "half_squat",
+    "too_fast",
+    "too_slow",
+    "dropped_fast",
+    "uneven_legs"
+  ],
+  "frames": 32,
+  "stand_above": 0.66,
+  "squat_below": 0.6,
+  "half_squat_above": 0.44,
+  "too_fast_s": 0.75,
+  "too_slow_s": 6.0,
+  "channel_weights": {
+    "knee2d_L": 1.0,
+    "knee2d_R": 1.0,
+    "hip_drop": 1.0,
+    "shin_drop": 0.85,
+    "knee_cave": 1.0,
+    "knee_cave_L": 0.95,
+    "knee_cave_R": 0.95,
+    "hip_shift": 0.9,
+    "knee_asym": 0.9,
+    "stance_w": 0.75,
+    "ankle_y_diff": 0.6,
+    "chest_drop": 0.45,
+    "side_tilt": 0.35,
+    "torso_lean_z": 0.3
+  },
+  "mistake_weights": {
+    "knee_caving": 1.0,
+    "forward_lean": 0.7,
+    "hips_shoot_up": 0.85,
+    "hip_shift": 0.85,
+    "heel_lift": 0.55
+  },
+  "mistake_thresholds": {
+    "knee_caving": 0.5,
+    "forward_lean": 0.55,
+    "hips_shoot_up": 0.52,
+    "hip_shift": 0.5,
+    "heel_lift": 0.58
+  },
+  "advice": {
+    "not_full_body": "Step back so your whole body (head to feet) fits in camera.",
+    "half_squat": "Go deeper \u2014 lower your hips until thighs are parallel.",
+    "too_fast": "Do it slower \u2014 control your squat.",
+    "too_slow": "Keep a steady pace \u2014 a bit too slow.",
+    "dropped_fast": "Lower down under control \u2014 don't drop straight down.",
+    "uneven_legs": "Push evenly with both legs \u2014 don't favor one side.",
+    "feet_too_narrow": "Widen your feet to about shoulder-width.",
+    "feet_too_wide": "Bring your feet slightly closer together.",
+    "hand_support": "Don't push off your knees or hold support \u2014 keep hands free.",
+    "knee_caving": "Push your knees outward \u2014 don't let them cave inward!",
+    "forward_lean": "Keep your chest up \u2014 don't fold forward!",
+    "hips_shoot_up": "Drive chest and hips up together \u2014 don't shoot hips up first!",
+    "hip_shift": "Keep your hips centered \u2014 don't shift sideways!",
+    "heel_lift": "Keep your heels flat on the floor \u2014 don't lift onto toes!"
+  }
+}

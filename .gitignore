@@ -1,0 +1,19 @@
+# Large generated synthetic frame CSVs (regenerate with make_squat_dataset_v2.py)
+synthetic_squat_sets_v1.csv
+synthetic_squat_sets_v2.csv
+
+# Recorded webcam & test videos (never uploaded)
+*.mp4
+*.avi
+*.mov
+
+# Audit thumbnails & snapshots
+*.jpg
+*.png
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
